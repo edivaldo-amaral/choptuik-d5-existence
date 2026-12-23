@@ -1,0 +1,21 @@
+colunas verificadas: 654375 (todas); M = 3598395*2^-13 = 439.2572021484375 em 3_1_1_13
+final                              A0=  672 L4=0.56250 L5=1.01036 L6= 439.264 | S2=0.7429 S3=0.9523 S45=2^21 R=2^-28  1-(S23+S45 R)=0.0399  sharp=0.723  fixas=True  FECHA=True
+L5 = 2048/2027 = 1.0103601381
+L6 = 1919144/4369 = 439.2639047837
+S1 = 1/8589934592;  S2 = 0.7429479551;  S3 = 0.9523352813;  S45 = 2097152;  R = 1/268435456
+(r1) S1 + S23 R + S45 R^2/2 = 3.678693e-09 <= R = 3.725290e-09: True (folga relativa 0.0125)
+(r2) S23 + S45 R = 0.9601477813 < 1: True;  margem 1 - (S23 + S45 R) = 0.039852
+(r3) R < kappa* (mu_A + mu_B) = 0.1579013475: True
+condicao sharp: 0.722691 < 1
+   K2 <= K2bound                                              True
+   L6 K2 (1+K1)/kappa* <= S4                                  True
+   c L6 K2 <= S5 (c = 6)                                      True
+   l4EXTRA2: ||A||(K2 M1 + M2 K3) + M3 K3 <= L4               True
+   l3sharpEXTRA2: ||A#||(K2# M1 + M2 K3#) + M3 K3# <= L3#     True
+   (r1) S1 + S23 R + S45 R^2/2 <= R                           True
+   (r2) S23 + S45 R < 1                                       True
+   (r3) R < kappa* (mu_A + mu_B)                              True
+   condicao sharp < 1                                         True
+   S2, S3 >= minimos                                          True
+caudas: principal 0.5210986442 <= 9/16; sharp 0.1802855364 <= 5/8
+maior M (inteiro) com que ainda fecha: 466;  CADEIA FECHA: SIM

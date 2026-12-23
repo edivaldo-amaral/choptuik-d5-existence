@@ -1,0 +1,28 @@
+RT parametrizado: n = 3 (D = 5), omega_4 = sqrt(n/2) w4
+
+OpenMP uses OMP_NUM_THREADS = 4 threads.
+There are 8 processors available.
+
+Loading reference field from file RefA.dat ... done.
+(l1 norm of omega) <= 1632*2^(-8)
+(mu) = 173614367557*2^(-40)
+(mu - (mean of omega3 at xi=0)) = 302674052177105668978*2^(-70)
+
+(l1 operator norm of JInv_refA) <= 114*2^(0)
+
+(l1 operator norm of J_aux2) <= 5*2^(0)
+
+Loading reference field from file B2.dat ... done.
+(l1 norm of omega) <= 1632*2^(-8)
+(mu) = 220082357351055814032644386390314846144306*2^(-140)
+(mu - (mean of omega3 at xi=0)) = 357334450303780493223514961509536405694948*2^(-140)
+
+Loading difference field refB ... done.
+(l1 norm of omega) <= 2744*2^(-32)
+(abs value of mu) <= 87*2^(-40)
+
+(l1 norm of OmegaPlus(refAplusB)) <= 1719450252319202400053576388744084157779491251859159686964303380441284731774777825*2^(-320)
+(l1 norm of RegularizedDivByXi(OmegaPlus(refAplusB))) <= 5163390354809715197333770055170671826525938316697841873008273489242857743388298924*2^(-320)
+(l1 norm of SBold(OmegaPlus(refAplusB))) <= 2968013021037994293468585007965997265379272073874470584708422886680757290221733662*2^(-320)
+
+{"cmd": "choptuik_n3_refb AvaliaRef B2.dat", "codigo": 0, "morto_pelo_teto": false, "pico_rss_mb": 60.7, "wall_s": 44.99, "cpu_s": 44.9, "maxrss_filho_mb": 61.5, "inicio": "2026-12-09T19:51:03"}

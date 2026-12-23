@@ -1,0 +1,183 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb,bm}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+% notacao de RT (ext/rt-src/choptuik.tex)
+\newcommand{\Band}{\mathbb{B}}
+\newcommand{\BandI}{\mathbb{B}^{\mathrm{inv}}}
+\newcommand{\Space}{\mathcal{V}}
+\newcommand{\SSPACE}{\bm{\mathcal{V}}}
+\newcommand{\SELECTION}{\mathbf{S}}
+\newcommand{\Rxi}{\Xi^{-1,\mathrm{reg}}}
+\newcommand{\XiOdd}{\mathcal{V}_{\mathrm{odd}}}
+\newcommand{\ks}{\mathfrak{s}}
+\newcommand{\kt}{\mathfrak{t}}
+\newcommand{\kq}{\mathfrak{q}}
+\newcommand{\KT}{\bm{\mathfrak{t}}}
+\newcommand{\KQ}{\bm{\mathfrak{q}}}
+\newcommand{\muA}{\mu_{\mathrm{A}}}
+\newcommand{\OO}{\mathbb{J}}
+\newcommand{\DD}[1]{\not{#1}}
+\newcommand{\OOA}{\mathbb{J}^{\mathrm{A}}\!}
+\newcommand{\OOB}{\mathbb{J}^{\mathrm{B}}\!}
+\newcommand{\LINDEC}{\mathbb{L}}
+\title{Constantes da \S5 de Reiterer--Trubowitz em dimens\~ao $D = n+2$:\\
+$\mathcal{K}_1$, $\mathcal{K}_1^\sharp$, as constantes de $\Gamma_2$, $\Gamma_2^\sharp$ e $\mathcal{M}_1$, $\mathcal{M}_2$, $\mathcal{M}_3$}
+\date{11/12/2026 --- \texttt{rt\_n/derivacoes/constantes\_dim\_n.tex}}
+\begin{document}
+\maketitle
+
+\noindent Refer\^encias: as equa\c{c}\~oes e r\'otulos citados s\~ao os de \texttt{ext/rt-src/choptuik.tex} (RT), com o
+n\'umero da linha. A confer\^encia por m\'aquina est\'a em \texttt{rt\_n/constante\_gamma2.py} (l\^e as constantes dos macros
+do c\'odigo C de cada $n$) e em \texttt{rt\_n/cadeia\_s5.py}. Em $n=2$ tudo abaixo reproduz os literais de RT.
+
+\section{O que depende de $n$}
+Pela deriva\c{c}\~ao em dimens\~ao geral (\texttt{rt\_dim\_geral.py}: Ricci calculado em $D=4,5,6$; ver LEIAME, 17/11), as
+equa\c{c}\~oes $\Omega^\sigma_i(n)$ t\^em a mesma parte principal que as de RT; mudam s\'o os coeficientes dos termos de ordem
+zero. Na formula\c{c}\~ao da \S4 de RT isso quer dizer: \emph{mudam s\'o $\Gamma_1$, $\Gamma_2$, $\Gamma_1^\sharp$, $\Gamma_2^\sharp$
+e os termos em $\mu$ da identidade $\sharp$}; n\~ao mudam $\OO_\mu$, $\DD{\OO}$, $\mathbb{H}_\mu$, $\SELECTION$, $\SELECTION^\sharp$,
+$\Rxi$, $\Band$, $\BandI$, a convolu\c{c}\~ao, as normas, $\kappa_1,\kappa_2,\kappa_*$, os cortes e a condi\c{c}\~ao de fase.
+Tamb\'em n\~ao mudam (b) e (d) de \textbf{2Dpre}: (d) \'e $\mu+\xi^2Q>0$ com $Q=(\omega_1-\omega_2^--\omega_2^+)/(2\xi)$
+(RT:658, 830), e \texttt{rt\_dim\_geral.py} define $\omega_1 = 2\xi Q + \omega_2^+ + \omega_2^-$ do mesmo modo em todo $n$.
+
+Para $n\neq 2$ o c\'odigo usa $w_4 = \omega_4/\sqrt{n/2}$ (torna di\'adicos os coeficientes de $n=3$). Toda a prova
+(normas, $\SSPACE$, $\Gamma$'s) \'e feita nessas vari\'aveis; a quarta equa\c{c}\~ao, linear em $\omega_4$, \'e dividida pelo
+mesmo fator. A \emph{mudan\c{c}a de escala}, com $n$ fixo, n\~ao altera o coeficiente linear de $v_4$ em $\Gamma_1$; entre
+dimens\~oes ele muda, porque \'e $n/2$: vale $1$ em $n=2$ e $3/2$ em $n=3$.
+
+\section{O operador $\Gamma_1$ em dimens\~ao $n$}
+Substituindo RT:1208,
+\begin{equation}\label{g1n}
+\Gamma_1\mathbf{v} = \begin{pmatrix}
+n\, v_1\\
+(n-1)\,v_1 + v_2 - P v_2\\
+2Pv_3 - 2Pv_2\\
+-\tfrac12 n(n-1)\, v_1\\
+\tfrac12 n\,(v_4 - Pv_4)
+\end{pmatrix},
+\qquad
+\Gamma_1^\sharp\mathbf{w} = \begin{pmatrix} 0\\ (n-1)\,w_1\end{pmatrix}.
+\end{equation}
+Em $n=2$ s\~ao exatamente RT:1208 e RT:1354. No c\'odigo de $n=3$: macro \verb+__GAMMA1_aux__+ de
+\texttt{rt\_n/n3/GAMMA1\_macro.c} (coeficientes $6,\,(4,\pm2),\,(\mp4),\,-6,\,\pm3$ seguidos de $\times\frac12$) e
+\verb+MultiField_c_XiDiv_GAMMA1_SHARP_add_to+ (fator 2).
+
+\section{Estimativa para $\SELECTION\Gamma_1$ (substitui RT:1683--1690)}
+Sejam $a_i^\pm = \frac12(v_i\pm Pv_i)$, $i=2,3,4$. Por RT:1637,
+$\|\mathbf{v}\|_{\SSPACE} = \|v_1\|_\Space + \sum_{i=2}^4\big(\|a_i^+\|_\Space + \|a_i^-\|_\Space\big)$.
+Por RT:1030, $\Rxi = 2\Band_{1,1}\BandI_{2,1}$, e pelas estimativas de $\Band$, $\BandI$ de RT:1650--1660 (com $C_f=1$),
+\begin{equation}\label{rxi}
+\|\Rxi\|_{\Space\leftarrow\Space} \le 2\|\Band_{1,1}\BandI_{2,1}\|_{\Space\leftarrow\Space} \le 2(\kappa_2)^{-1}\big(1-(\kappa_2)^{-2}\big)^{-1}.
+\end{equation}
+
+\noindent\textbf{Afirma\c{c}\~ao.} \emph{Com $c_1(n) = \max\{(n-1)+\tfrac12 n(n-1),\; 2,\; n\}$,}
+\begin{equation}\label{k1n}
+\|\SELECTION\Gamma_1\|_{\SSPACE\leftarrow\SSPACE} \le 2c_1(n)\,\|\Band_{1,1}\BandI_{2,1}\|_{\Space\leftarrow\Space}
+\le \mathcal{K}_1 \stackrel{\text{def}}{=} 2c_1(n)\,(\kappa_2)^{-1}\big(1-(\kappa_2)^{-2}\big)^{-1}.
+\end{equation}
+\emph{Em $n=2$: $c_1=2$ e $\mathcal{K}_1 = 4(\kappa_2)^{-1}(1-(\kappa_2)^{-2})^{-1} = 80/9$ (RT:1687). Em $n=3$: $c_1 = 5$ e
+$\mathcal{K}_1 = 10(\kappa_2)^{-1}(1-(\kappa_2)^{-2})^{-1} = 200/9$.}
+
+\smallskip\noindent\emph{Prova.} Pela segunda forma de $\SELECTION$ (RT:1156--1167), $\SELECTION$ aplica $\Rxi$ \`as componentes
+$1,2,4,5$ de \eqref{g1n}, descarta a componente 3 e aplica $\frac12(1-P)$ \`a primeira:
+$$
+\SELECTION\Gamma_1\mathbf{v} = \Big(\tfrac12(1-P)\Rxi(n v_1),\;\; \Rxi\big((n-1)v_1 + 2a_2^-\big),\;\;
+\Rxi\big(-\tfrac12 n(n-1)v_1\big),\;\; \Rxi\big(n\,a_4^-\big)\Big),
+$$
+pois $v_2-Pv_2 = 2a_2^-$ e $\frac12 n(v_4-Pv_4) = n\,a_4^-$. A primeira componente \'e nula: $v_1\in\XiOdd$ (defini\c{c}\~ao de
+$\SSPACE$, RT:947), $\Band_{1,1}$ desloca o \'indice de Chebyshev de 1 e $\BandI_{2,1}$ de quantidades pares, logo $\Rxi v_1$
+s\'o tem coeficientes com $n$ par, e $\frac12(1-P) = \frac12(1-\Band_{0,(-1)^n})$ os anula. (\'E a observa\c{c}\~ao de RT:1690.)
+Pela desigualdade triangular e \eqref{rxi},
+$$
+\|\SELECTION\Gamma_1\mathbf{v}\|_{\SSPACE} \le \|\Rxi\|\Big(\big((n-1)+\tfrac12n(n-1)\big)\|v_1\| + 2\|a_2^-\| + n\|a_4^-\|\Big)
+\le \|\Rxi\|\, c_1(n)\, \|\mathbf{v}\|_{\SSPACE}. \qquad\square
+$$
+Em $n=2$ os tr\^es coeficientes valem 2; em $n=3$ valem $5$ ($v_1$), $2$ ($a_2^-$) e $3$ ($a_4^-$). O ``4'' de RT:1687 \'e
+$2\times 2$: o 2 de $\Rxi = 2\Band_{1,1}\BandI_{2,1}$ vezes o coeficiente m\'aximo de $n=2$.
+
+\section{Estimativa para $\Rxi\Gamma_1^\sharp$ (substitui RT:1864)}
+Por \eqref{g1n}, $\Rxi\Gamma_1^\sharp\mathbf{w} = (0,\,(n-1)\Rxi w_1)$ e $\|\mathbf{w}\|_{\SSPACE^\sharp} = \|w_1\|+\|w_{2\sharp}\|$
+(RT:1829), logo
+$$
+\|\Rxi\Gamma_1^\sharp\|_{\SSPACE^\sharp\leftarrow\SSPACE^\sharp} \le \mathcal{K}_1^\sharp \stackrel{\text{def}}{=}
+2(n-1)(\kappa_2)^{-1}\big(1-(\kappa_2)^{-2}\big)^{-1},
+$$
+que d\'a $40/9$ em $n=2$ (RT:1864) e $80/9$ em $n=3$.
+
+\section{Estimativas para $\Gamma_2$ e $\Gamma_2^\sharp$ (substituem os ``3'' de RT:1645 e RT:1863)}
+O m\'etodo de RT:1578--1641 vale sem mudan\c{c}a: $\|\SELECTION\Xi\Gamma_2(\mathbf{v},\cdot)\|$ \'e no m\'aximo o maior dos sete
+n\'umeros $\|\text{coluna}_k(\mathbf{v})\|_{\SSPACE}$, onde a coluna $k$ multiplica (por convolu\c{c}\~ao) $w_1$,
+$\frac12(w_2\pm Pw_2)$, $\frac12(w_3\pm Pw_3)$, $\frac12(w_4\pm Pw_4)$; e $\|\text{coluna}_k(\mathbf{v})\|\le c^{(k)}\|\mathbf{v}\|$,
+com $c^{(k)}$ o maior, entre os \'atomos $v_1, a_i^\pm$, da soma dos m\'odulos dos coeficientes do \'atomo nas componentes da
+coluna. Em $n=3$ as colunas (normaliza\c{c}\~ao de RT:1583--1630; do macro \verb+_sp_GAMMA2_AUX_A_+ de \texttt{rt\_n/n3/choptuik.c},
+que calcula $2\SELECTION\Xi\Gamma_2$) s\~ao:
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+coluna & componentes $(y_1,y_2,y_3,y_4)$ & somas por \'atomo $\to c^{(k)}$\\
+\midrule
+$w_1$ & $\frac14(v_2{+}Pv_2{-}v_3{-}Pv_3,\; 2v_1{-}2v_2{+}2Pv_2,\; -3v_1{+}3v_2{-}3Pv_2,\; 0)$ & $v_1\,\frac54,\ a_2^+\,\frac12,\ a_2^-\,\frac52,\ a_3^+\,\frac12 \to \frac52$\\
+$\frac12(w_2{+}Pw_2)$ & $\frac12(v_1{-}v_3{+}Pv_3,\; 3v_2{+}3Pv_2,\; -3v_2{-}3Pv_2,\; \frac32(v_4{+}Pv_4))$ & $v_1\,\frac12,\ a_2^+\,6,\ a_3^-\,1,\ a_4^+\,\frac32 \to 6$\\
+$\frac12(w_2{-}Pw_2)$ & $\frac12(0,\; -2v_1{-}v_2{+}Pv_2,\; 3v_1,\; -\frac32(v_4{-}Pv_4))$ & $v_1\,\frac52,\ a_2^-\,1,\ a_4^-\,\frac32 \to \frac52$\\
+$\frac12(w_3{+}Pw_3)$ & $\frac12(-v_1,0,0,0)$ & $\frac12$\\
+$\frac12(w_3{-}Pw_3)$ & $\frac12(-v_2{-}Pv_2,0,0,0)$ & $1$\\
+$\frac12(w_4{+}Pw_4)$ & $\frac12(v_4{-}Pv_4,\; 0,\; \frac32(v_4{+}Pv_4),\; \frac32(v_2{+}Pv_2))$ & $\frac32$\\
+$\frac12(w_4{-}Pw_4)$ & $\frac12(v_4{+}Pv_4,\; 0,\; -\frac32(v_4{-}Pv_4),\; -\frac32(v_2{-}Pv_2))$ & $\frac32$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Logo, em lugar de RT:1645,
+$$\|\SELECTION\Xi\Gamma_2(\mathbf{v},\mathbf{w})\|_{\SSPACE} \le c\,\|\mathbf{v}\|_{\SSPACE}\|\mathbf{w}\|_{\SSPACE},\qquad c = 6\ (n=3),\quad c = 3\ (n=2).$$
+O m\'aximo vem da coluna de $\frac12(w_2+Pw_2)$: $\frac32(v_2+Pv_2) = 3a_2^+$ nas componentes 2 e 3 (em $n=2$: $2a_2^+$ e $a_2^+$, soma 3).
+Para $\Gamma_2^\sharp$ (RT:1355--1381; macro \verb+_sp_GAMMA2_SHARP_AUX_A_+), em $n=3$:
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+coluna & componentes $(y_1,y_{2\sharp})$ & somas por \'atomo $\to c^{\sharp(k)}$\\
+\midrule
+$w_1$ & $\frac12(v_2{+}Pv_2{-}v_3{-}Pv_3,\; 2v_1{-}2v_2{+}2Pv_2)$ & $v_1\,1,\ a_2^+\,1,\ a_2^-\,2,\ a_3^+\,1 \to 2$\\
+$\frac12(w_{2\sharp}{+}Pw_{2\sharp})$ & $\frac12(-2v_1{-}v_3{+}Pv_3,\; -2v_1{+}2v_2{+}4Pv_2)$ & $v_1\,2,\ a_2^+\,3,\ a_2^-\,1,\ a_3^-\,1 \to 3$\\
+$\frac12(w_{2\sharp}{-}Pw_{2\sharp})$ & $\frac12(2v_2{+}2Pv_2{+}v_3{+}Pv_3,\; -2v_1{+}2v_2{+}4Pv_2)$ & $v_1\,1,\ a_2^+\,5,\ a_2^-\,1,\ a_3^+\,1 \to 5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Logo, em lugar de RT:1863, $\|\Gamma_2^\sharp(\mathbf{v},\cdot)\|_{\SSPACE^\sharp\leftarrow\SSPACE^\sharp}\le c^\sharp\|\mathbf{v}\|_{\SSPACE}$ com
+$c^\sharp = 5$ ($n=3$), $c^\sharp = 3$ ($n=2$). Com $-2v_1+2v_2+4Pv_2 = -2v_1 + 6a_2^+ - 2a_2^-$ e $2v_2+2Pv_2 = 4a_2^+$.
+
+\section{Termos exteriores: $\mathcal{M}_1$, $\mathcal{M}_2$, $\mathcal{M}_3$ (RT:1996--2128)}
+\textbf{$\mathcal{M}_1$.} Em RT:2041, $\|\KQ A\overline{\KT}\| = \muA\|\KQ\SELECTION\Gamma_1\overline{\KT}\| \le \muA\, 4\,\|\kq\Band_{1,1}\BandI_{2,1}\overline{\kt}\|$.
+O ``4'' \'e o mesmo de $\mathcal{K}_1$: a prova da \S3 vale com os cortes, porque $\kq$, $\overline{\kt}$ agem em cada componente,
+comutam com $P$ e com a multiplica\c{c}\~ao por constantes, e $\overline{\kt}v_1\in\XiOdd$. Assim
+$\|\KQ\SELECTION\Gamma_1\overline{\KT}\| \le 2c_1(n)\|\kq\Band_{1,1}\BandI_{2,1}\overline{\kt}\|$ e, do lado $\sharp$ (RT:2124),
+$\|\KQ\Rxi\Gamma_1^\sharp\overline{\KT}\| \le 2(n-1)\|\kq\Band_{1,1}\BandI_{2,1}\overline{\kt}\|$. Como $c_1(n)\ge n-1$, em lugar de RT:2004 (onde o 4 aparece escrito):
+$$\mathcal{M}_1 = 2c_1(n)\,\muA\,(\kappa_2)^{-(n(\kt)-n(\kq)+1)}\big(1-(\kappa_2)^{-2}\big)^{-1}\qquad(2c_1 = 4 \text{ em } n=2,\ 10 \text{ em } n=3).$$
+Com os cortes de RT ($n(\kt)-n(\kq)+1 = 751$): $\mathcal{M}_1 = 2^{-240{,}86}$ em $n=2$ ($\le 2^{-240}$, RT:2228) e
+$\mathcal{M}_1 = 2^{-239{,}64}$ em $n=3$; o literal ``$\mathcal{M}_1\le 2^{-240}$'' passa a $\mathcal{M}_1\le 2^{-239}$.
+(At\'e 11/12 o \texttt{cadeia\_s5.py} usava o 4 de $n=2$; o efeito num\'erico em \texttt{l4EXTRA2} \'e nulo.)
+
+\smallskip\noindent\textbf{$\mathcal{M}_2$, $\mathcal{M}_3$.} As provas (A) e (B) de RT:2060--2109 s\'o usam $(\OOA_{\muA})^{-1}$,
+$(\OOB_{\muA})^{-1}$, $\LINDEC_{\muA}^{-1}$, $\BandI$, $\Band$ e os cortes, que n\~ao dependem de $n$; $n$ entra s\'o por $\muA$:
+$$\mathcal{M}_2 = 4\muA^{-1}(\kappa_2)^{-(n(\kq)-n(\ks)+1)}\big(1-(\kappa_2)^{-1}\big)^{-1},\qquad
+\mathcal{M}_3 = 2\big(1-(\kappa_2)^{-1}\big)^{-1}\max\big\{2/m(\kq),\ \muA^{-1}(n(\kq)-1)^{-1}\big\}\big(1+(\kappa_2)^{-1}\big).$$
+Com $\kappa_2 = 5/4$, $m(\kq)=1350$, $n(\kq)=4050$: $\mathcal{M}_3 = 18\max\{2/1350,\ 1/(4049\,\muA)\}$.
+\begin{itemize}
+\item $n=2$, $\muA = 722873400\cdot2^{-32} = 0{,}168307$: domina $2/1350$; $\mathcal{M}_3 = 2/75 = 0{,}026667 \le 0{,}027$ (RT:2230).
+\item $n=3$, $\muA = 173614367557\cdot 2^{-40} = 0{,}157901$: domina o termo em $\muA$, porque
+$4049\,\muA = 639{,}34 < 675$; $\mathcal{M}_3 = 18\cdot 2^{40}/(4049\cdot 173614367557) = 0{,}028154$, logo
+$\mathcal{M}_3 \le 0{,}0282$ (e \emph{n\~ao} $\le 0{,}027$).
+\end{itemize}
+$\mathcal{M}_2 = 2^{-1055{,}79}$ ($n=2$) e $2^{-1055{,}70}$ ($n=3$): o literal ``$\le 2^{-1055}$'' (RT:2229) continua valendo.
+
+\section{Onde essas constantes entram}
+$\mathcal{K}_1$: em $\mathcal{S}_2$, $\mathcal{S}_3$, $\mathcal{S}_4$ (RT:1737--1740) e em $\mathcal{K}_3 = \muA\mathcal{K}_1 + 2\mathcal{L}_1$.
+$\mathcal{K}_1^\sharp$: na condi\c{c}\~ao $\sharp$ (RT:1896--1900) e em $\mathcal{K}_3^\sharp$. $c$: em $\mathcal{S}_3$ (termo $2c\mathcal{L}_2$;
+RT: $6\mathcal{L}_2$) e em $\mathcal{S}_5\ge c\,\mathcal{L}_6\mathcal{K}_2$ (RT: $3\mathcal{L}_6\mathcal{K}_2$). $c^\sharp$: no termo
+$c^\sharp\mathcal{L}_5^\sharp\mathcal{K}_2^\sharp\mathcal{L}_2^\sharp$ (RT: 3). $\mathcal{M}_1,\mathcal{M}_2,\mathcal{M}_3$: em \texttt{l4EXTRA2}
+e \texttt{l3sharpEXTRA2} (RT:1996--1999). Com os valores finais de $n=3$ (refB B2, $\|\mathfrak{A}\|=672$, $\mathcal{L}_4=9/16$, $\mathcal{L}_6=439{,}264$ medido no INV) a cadeia
+fecha com $\mathcal{R} = 2^{-28}$ e lado esquerdo $\sharp$ igual a $0{,}723$ (\texttt{rt\_n/gothicA\_n3/cadeia\_passo2.py}).
+O valor $2^{-31}$ de vers\~oes anteriores usava $\mathcal{L}_6=258$, de $n=2$, que o INV de $n=3$ n\~ao confirma.
+
+\end{document}

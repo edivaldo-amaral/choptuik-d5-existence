@@ -1,0 +1,482 @@
+[
+ {
+  "modo": "INV",
+  "coluna": "3_1_1_13",
+  "defeito": 743.2928147763146,
+  "raio": 0.0,
+  "defeito_C": 744,
+  "norma": 439.2570951935794,
+  "teto13": [
+   3598395,
+   3598395
+  ],
+  "norma_C": 3598395,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "1_0_4_129",
+  "defeito": 63448.548378284024,
+  "raio": 0.0,
+  "defeito_C": 63449,
+  "norma": 1.9482598963543651,
+  "teto13": [
+   15961,
+   15961
+  ],
+  "norma_C": 15961,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "2_0_2_61",
+  "defeito": 1066.1409559680887,
+  "raio": 0.0,
+  "defeito_C": 1067,
+  "norma": 1.369870458504245,
+  "teto13": [
+   11222,
+   11222
+  ],
+  "norma_C": 11222,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "1_0_0_184",
+  "defeito": 1346.6909343901152,
+  "raio": 0.0,
+  "defeito_C": 1347,
+  "norma": 1.8489230376709687,
+  "teto13": [
+   15147,
+   15147
+  ],
+  "norma_C": 15147,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "0_0_2_389",
+  "defeito": 94.68806810668461,
+  "raio": 0.0,
+  "defeito_C": 95,
+  "norma": 1.2977646467861403,
+  "teto13": [
+   10632,
+   10632
+  ],
+  "norma_C": 10632,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "3_1_47_29",
+  "defeito": 0.2215464343771882,
+  "raio": 0.0,
+  "defeito_C": 1,
+  "norma": 1.4451535129556334,
+  "teto13": [
+   11839,
+   11839
+  ],
+  "norma_C": 11839,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "2_0_36_196",
+  "defeito": 1867.59520656452,
+  "raio": 0.0,
+  "defeito_C": 1868,
+  "norma": 1.041251847753276,
+  "teto13": [
+   8530,
+   8530
+  ],
+  "norma_C": 8530,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "3_0_49_345",
+  "defeito": 474.0323364613293,
+  "raio": 0.0,
+  "defeito_C": 475,
+  "norma": 1.558901206778541,
+  "teto13": [
+   12771,
+   12771
+  ],
+  "norma_C": 12771,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "0_1_126_57",
+  "defeito": 1.06102119018283,
+  "raio": 0.0,
+  "defeito_C": 2,
+  "norma": 1.1265536587738327,
+  "teto13": [
+   9229,
+   9229
+  ],
+  "norma_C": 9229,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "1_1_148_127",
+  "defeito": 21.88533270539518,
+  "raio": 0.0,
+  "defeito_C": 22,
+  "norma": 1.1322207937742652,
+  "teto13": [
+   9276,
+   9276
+  ],
+  "norma_C": 9276,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "1_1_92_345",
+  "defeito": 2440.8410215575277,
+  "raio": 0.0,
+  "defeito_C": 2441,
+  "norma": 1.4645891358309673,
+  "teto13": [
+   11998,
+   11998
+  ],
+  "norma_C": 11998,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "3_1_197_31",
+  "defeito": 4.399444529989589,
+  "raio": 0.0,
+  "defeito_C": 5,
+  "norma": 1.080590851016191,
+  "teto13": [
+   8853,
+   8853
+  ],
+  "norma_C": 8853,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "2_1_238_290",
+  "defeito": 0.45253082818848595,
+  "raio": 0.0,
+  "defeito_C": 1,
+  "norma": 1.0048072416874336,
+  "teto13": [
+   8232,
+   8232
+  ],
+  "norma_C": 8232,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "0_1_206_717",
+  "defeito": 823.2910129875652,
+  "raio": 0.0,
+  "defeito_C": 824,
+  "norma": 1.22751749193986,
+  "teto13": [
+   10056,
+   10056
+  ],
+  "norma_C": 10056,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "1_0_124_266",
+  "defeito": 152.74312696157546,
+  "raio": 0.0,
+  "defeito_C": 153,
+  "norma": 1.6057153445707943,
+  "teto13": [
+   13155,
+   13155
+  ],
+  "norma_C": 13155,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "2_1_38_18",
+  "defeito": 0.16207110688512003,
+  "raio": 0.0,
+  "defeito_C": 1,
+  "norma": 1.0273922411076917,
+  "teto13": [
+   8417,
+   8417
+  ],
+  "norma_C": 8417,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "2_1_2_109",
+  "defeito": 256.32071069882073,
+  "raio": 0.0,
+  "defeito_C": 257,
+  "norma": 1.2262927944442918,
+  "teto13": [
+   10046,
+   10046
+  ],
+  "norma_C": 10046,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "0_0_70_431",
+  "defeito": 288.8259140535087,
+  "raio": 0.0,
+  "defeito_C": 289,
+  "norma": 1.3632753494938517,
+  "teto13": [
+   11168,
+   11168
+  ],
+  "norma_C": 11168,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "3_1_39_8",
+  "defeito": 63.65951777851702,
+  "raio": 0.0,
+  "defeito_C": 64,
+  "norma": 1.3366124300368578,
+  "teto13": [
+   10950,
+   10950
+  ],
+  "norma_C": 10950,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "1_1_108_172",
+  "defeito": 101.73964920193063,
+  "raio": 0.0,
+  "defeito_C": 102,
+  "norma": 1.4839898560280291,
+  "teto13": [
+   12157,
+   12157
+  ],
+  "norma_C": 12157,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "3_1_133_709",
+  "defeito": 96.93508693083983,
+  "raio": 0.0,
+  "defeito_C": 97,
+  "norma": 1.2631726195951107,
+  "teto13": [
+   10348,
+   10348
+  ],
+  "norma_C": 10348,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "INV",
+  "coluna": "3_1_83_507",
+  "defeito": 160.43595213826592,
+  "raio": 0.0,
+  "defeito_C": 161,
+  "norma": 1.374268851034846,
+  "teto13": [
+   11259,
+   11259
+  ],
+  "norma_C": 11259,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "SHARP_INV",
+  "coluna": "1_1_48_63",
+  "defeito": 0.24649394760636437,
+  "raio": 0.0,
+  "defeito_C": 1,
+  "norma": 1.1786176837489708,
+  "teto13": [
+   9656,
+   9656
+  ],
+  "norma_C": 9656,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "SHARP_INV",
+  "coluna": "1_0_2_160",
+  "defeito": 49.56309611123734,
+  "raio": 0.0,
+  "defeito_C": 50,
+  "norma": 1.1600831199109252,
+  "teto13": [
+   9504,
+   9504
+  ],
+  "norma_C": 9504,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "SHARP_INV",
+  "coluna": "0_0_38_475",
+  "defeito": 31.174963132704377,
+  "raio": 0.0,
+  "defeito_C": 32,
+  "norma": 1.1266582685255573,
+  "teto13": [
+   9230,
+   9230
+  ],
+  "norma_C": 9230,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "SHARP_INV",
+  "coluna": "0_1_158_15",
+  "defeito": 0.3484491111031887,
+  "raio": 0.0,
+  "defeito_C": 1,
+  "norma": 1.0317898648190982,
+  "teto13": [
+   8453,
+   8453
+  ],
+  "norma_C": 8453,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "SHARP_INV",
+  "coluna": "1_0_114_196",
+  "defeito": 40.20915571992379,
+  "raio": 0.0,
+  "defeito_C": 41,
+  "norma": 1.082519849847481,
+  "teto13": [
+   8869,
+   8869
+  ],
+  "norma_C": 8869,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "SHARP_INV",
+  "coluna": "0_1_138_721",
+  "defeito": 29.100130009108813,
+  "raio": 0.0,
+  "defeito_C": 30,
+  "norma": 1.0890634743250045,
+  "teto13": [
+   8922,
+   8922
+  ],
+  "norma_C": 8922,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "SHARP_INV",
+  "coluna": "0_0_190_27",
+  "defeito": 0.3151027212753562,
+  "raio": 0.0,
+  "defeito_C": 1,
+  "norma": 1.028075480366655,
+  "teto13": [
+   8422,
+   8422
+  ],
+  "norma_C": 8422,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ },
+ {
+  "modo": "SHARP_INV",
+  "coluna": "0_0_40_543",
+  "defeito": 21.86279537654753,
+  "raio": 0.0,
+  "defeito_C": 22,
+  "norma": 1.1101789147360555,
+  "teto13": [
+   9095,
+   9095
+  ],
+  "norma_C": 9095,
+  "espaco": true,
+  "ok": true,
+  "igual_ao_arquivo": true
+ }
+]

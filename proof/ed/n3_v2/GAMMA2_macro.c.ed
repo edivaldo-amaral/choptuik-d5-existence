@@ -1,0 +1,34 @@
+88a
+Field_mult_2exp(&temp1,-3);					\
+.
+88d
+58a
+case _G2PAIR_(0,0): A(t,v2,8); A(t,v3,-4); P(t); A(t,v1,4); A(t,v2,-4); break; \
+case _G2PAIR_(0,1): A(t,v2,4); A(t,v3,4); P(t); A(t,v1,2); A(t,v2,4); break; \
+case _G2PAIR_(0,2): A(t,v1,-6); break; \
+case _G2PAIR_(0,3): A(t,v2,2); P(t); A(t,v1,-2); A(t,v2,2); break; \
+case _G2PAIR_(0,4): A(t,v2,-2); P(t); A(t,v1,2); A(t,v2,-2); break; \
+case _G2PAIR_(0,5): A(t,v4,-4); P(t); break; \
+case _G2PAIR_(0,6): A(t,v4,4); P(t); break; \
+case _G2PAIR_(1,0): A(t,v2,4); P(t); A(t,v1,4); A(t,v2,-4); break; \
+case _G2PAIR_(1,1): A(t,v2,6); P(t); A(t,v2,6); break; \
+case _G2PAIR_(1,2): A(t,v2,2); P(t); A(t,v1,-4); A(t,v2,-2); break; \
+case _G2PAIR_(2,1): A(t,v2,-4); A(t,v3,4); P(t); break; \
+case _G2PAIR_(2,2): A(t,v2,4); A(t,v3,-4); P(t); break; \
+case _G2PAIR_(2,3): A(t,v2,4); P(t); break; \
+case _G2PAIR_(2,4): A(t,v2,-4); P(t); break; \
+case _G2PAIR_(2,5): A(t,v4,-4); P(t); break; \
+case _G2PAIR_(2,6): A(t,v4,4); P(t); break; \
+case _G2PAIR_(3,0): A(t,v2,-6); P(t); A(t,v1,-6); A(t,v2,6); break; \
+case _G2PAIR_(3,1): A(t,v2,-6); P(t); A(t,v2,-6); break; \
+case _G2PAIR_(3,2): A(t,v1,6); break; \
+case _G2PAIR_(3,5): A(t,v4,3); P(t); A(t,v4,3); break; \
+case _G2PAIR_(3,6): A(t,v4,3); P(t); A(t,v4,-3); break; \
+case _G2PAIR_(4,1): A(t,v4,3); P(t); A(t,v4,3); break; \
+case _G2PAIR_(4,2): A(t,v4,3); P(t); A(t,v4,-3); break; \
+case _G2PAIR_(4,5): A(t,v2,3); P(t); A(t,v2,3); break; \
+case _G2PAIR_(4,6): A(t,v2,3); P(t); A(t,v2,-3); break; \
+.
+34,58d
+w
+q

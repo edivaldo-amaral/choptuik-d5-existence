@@ -1,0 +1,12 @@
+665a
+	Field_mult_c_then_add_to(&x,OmegaMinus->comp+0,2); // (n-1)
+.
+665d
+657a
+	Field_mult_c(&x,2); // (n-1)
+.
+575a
+	Field_mult_c(&temp,2); // (n-1)
+.
+w
+q

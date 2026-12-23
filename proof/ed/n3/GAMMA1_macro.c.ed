@@ -1,0 +1,16 @@
+29t29
+s/[[:space:]]*\\$/				\\/
+.a
+Field_mult_2exp(&temp,-1);					\
+.
+29d
+18a
+	case 0: A(t,v1,6); break;				\
+	case 1: A(t,v2,-2); P(t); A(t,v1,4); A(t,v2,2); break;	\
+	case 2: A(t,v2,-4); A(t,v3,4); P(t); break;		\
+	case 3: A(t,v1,-6); break;				\
+	case 4: A(t,v4,-3); P(t); A(t,v4,3); break;		\
+.
+14,18d
+w
+q

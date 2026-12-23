@@ -1,0 +1,11 @@
+/ext/
+/ref/
+/rt_n/orig/
+/rt_n/n3/
+/rt_n/n3_v2/
+/rt_n/gothicA_n3/n3_ga672/
+/.venv/
+__pycache__/
+/deposit_check.*/
+/preprint/refeitos.tmp
+/rt_n/amostra_indep/saida_parte*.json

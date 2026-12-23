@@ -1,0 +1,60 @@
+{
+ "exterior:EXTERIOR_ESTIMATE": {
+  "colunas": 26868000,
+  "ruins": 0,
+  "max": 570,
+  "onde": "1_0_192_750",
+  "n_220": 104521,
+  "max_abaixo_220": 219,
+  "onde_abaixo_220": "3_0_97_867"
+ },
+ "exterior:SHARP_EXTERIOR_ESTIMATE": {
+  "colunas": 11512800,
+  "ruins": 0,
+  "max": 133,
+  "onde": "0_0_200_751",
+  "n_220": 0,
+  "max_abaixo_220": 133,
+  "onde_abaixo_220": "0_0_200_751"
+ },
+ "ga672:EXTERIOR_ESTIMATE": {
+  "colunas": 1082850,
+  "ruins": 0,
+  "max": 571,
+  "onde": "1_0_194_750",
+  "n_220": 105179,
+  "max_abaixo_220": 219,
+  "onde_abaixo_220": "1_0_288_1358"
+ },
+ "inv:INV": {
+  "colunas": 654375,
+  "ruins": 0,
+  "max_defeito": 63449,
+  "onde_defeito": "1_0_4_129",
+  "max_norma": 3598395,
+  "onde_norma": "3_1_1_13",
+  "acima_RT": 16,
+  "m_max_acima": 2,
+  "n_max_acima": 21
+ },
+ "inv:SHARP_INV": {
+  "colunas": 280125,
+  "ruins": 0,
+  "max_defeito": 4356,
+  "onde_defeito": "0_0_16_67",
+  "max_norma": 218595,
+  "onde_norma": "0_1_2_13",
+  "acima_RT": 0,
+  "m_max_acima": 0,
+  "n_max_acima": 0
+ },
+ "exterior sem os refeitos:EXTERIOR_ESTIMATE": {
+  "colunas": 25785150,
+  "ruins": 0,
+  "max": 219,
+  "onde": "1_0_384_896",
+  "n_220": 0,
+  "max_abaixo_220": 219,
+  "onde_abaixo_220": "1_0_384_896"
+ }
+}
